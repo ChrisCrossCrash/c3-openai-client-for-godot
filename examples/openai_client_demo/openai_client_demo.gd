@@ -4,8 +4,8 @@ const CHAT_MODEL := "gpt-5.4-mini"
 const EMBEDDING_MODEL := "text-embedding-3-small"
 const TTS_MODEL := "gpt-4o-mini-tts"
 const TTS_VOICE := "marin"
-const STT_MODEL := "whisper-1"
-const IMAGE_MODEL := "gpt-image-1-mini"
+const STT_MODEL := "gpt-transcribe"
+const IMAGE_MODEL := "gpt-image-2.6-flare"
 
 @onready var client: C3OpenAIClient = $C3OpenAIClient
 @onready var audio_stream_player: AudioStreamPlayer = $AudioStreamPlayer

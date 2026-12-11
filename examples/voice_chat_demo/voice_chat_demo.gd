@@ -3,7 +3,7 @@ extends Node3D
 const CHAT_MODEL := "gpt-5.4-mini"
 const TTS_MODEL := "gpt-4o-mini-tts"
 const TTS_VOICE := "marin"
-const STT_MODEL := "whisper-1"
+const STT_MODEL := "gpt-transcribe"
 
 @export var min_db_threshold := -40.0
 @export_multiline var system_prompt := "You are a helpful AI assistant."
